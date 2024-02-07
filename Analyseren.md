@@ -8,7 +8,7 @@ Ik heb het project geforkt, hem gecloond in VScode en de wiki aangemaakt. Ook he
 Ik ben begonnen met mijn data invullen op de [FDND WHOIS pagina](https://whois.fdnd.nl/admin), nadat ik mijn persoonlijke [ID](https://fdnd.directus.app/items/person/53) had gevonden.
 
 # Aantekeningen 05/02
-Server side #1
+## Server side #1
 
 Http-request
 - Get
